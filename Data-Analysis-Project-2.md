@@ -38,7 +38,7 @@ This shows that we have a decently proportional margin of highly cited databases
 
 ##What did you calculate? 
 
-In my dataset I saw that highly cited databases are disproportionately less discontinued than the others. Medium range cited databases weren't simnifically less discontinued than the others. 
+In my dataset I saw that highly cited databases are significantly less discontinued than the others. Medium range cited databases weren't significantly less discontinued than the low or no citations databases. 
 
 ##How did you calculate it? 
 
