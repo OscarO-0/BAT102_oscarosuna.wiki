@@ -15,6 +15,7 @@ The number of databases with high citations was 852. The amount with medium rang
 I calculated this using the database for project 2, and using excel formulas to calculate and pull out the data for each type of citation range. 
 
 ##What are your observations and conclusions?
+
 Overall, we see that the medium range was the highest, but the amount with high citations wasn't too far behind. It seems that the databases in my dataset were relatively popular. Low citations and no citations tapered off into way lower number amounts. 
 
 
