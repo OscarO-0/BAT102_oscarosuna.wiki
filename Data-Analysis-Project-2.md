@@ -9,6 +9,7 @@
 ##What did you calculate?
 
 The number of databases with high citations was 852. The amount with medium range of citations was 1053. Low citations is 106. No citations was 77.
+
 ##How did you calculate it?
 
 I calculated this using the database for project 2, and using excel formulas to calculate and pull out the data for each type of citation range. 
